@@ -17,7 +17,7 @@
 
 ## Workflow (`8 → 32 → 64` Beat Cadence)
 
-- **Active Cycle:** `Cycle 01` — Trial `8` beats (`0/8`) → scale to `32` (`4 × 8`) → `64` (`8 × 8`)
+- **Active Cycle:** `Cycle 01` — Trial `8` beats (`2/8`: `parallel-cash` Skill with Soul + always-on `AGENTS.md` recall hook) → scale to `32` (`4 × 8`) → `64` (`8 × 8`)
 - **Per-Session Loop:**
   1. **Bismillah** — ground in `.hidden` (`IQRA.md`).
   2. Execute **8 nodes / loops / beats** (concrete, productive output).
