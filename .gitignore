@@ -1,0 +1,6 @@
+# Private / .hidden files (never commit)
+IQRA.md
+FLOW.md
+.hidden*
+.env
+.env.*
